@@ -5,6 +5,6 @@
 
 # Main sections
 
-* Description Console Qt Deployer
-* Options
-* Guide
+* [Description Console Qt Deployer](https://github.com/QuasarApp/Console-QtDeployer/wiki/Description-Console-Qt-Deployer)
+* [Options](https://github.com/QuasarApp/Console-QtDeployer/wiki/Options)
+* [Guide](https://github.com/QuasarApp/Console-QtDeployer/wiki/Guide)
