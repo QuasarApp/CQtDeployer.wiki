@@ -80,7 +80,7 @@ If we try to start the application, right after the build we get an error:
 ```
 
 From similar texts, we see that the application depends on the GUI qt libraries and qml libraries. Search and build all resources (libraries and plugins) will take a lot of time.
-To save time and effort, we will use the CQtDeployer utility (you can download it [here] (https://github.com/QuasarApp/Console-QtDeployer/releases))
+To save time and effort, we will use the CQtDeployer utility (you can download it [here](https://github.com/QuasarApp/Console-QtDeployer/releases))
 ``` bash
 ./CQtDeployer -bin MyApp -qmake ~ /Qt/5.11.1/gcc_64/bin/qmake -qmlDir ~/MyApp
 ```
