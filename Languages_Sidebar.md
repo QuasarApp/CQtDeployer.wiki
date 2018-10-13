@@ -1,3 +1,2 @@
-# Languages
 * Rus
-* Eng
+* [Eng](https://github.com/QuasarApp/Console-QtDeployer/wiki)
