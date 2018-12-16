@@ -7,7 +7,7 @@
 |-----------------------------|-----------------------------------------------------------------|
 |   help / h                  | show help.                                                      |
 |   always-overwrite          | Copy files even if the target file exists.                      |
-|   -bin    [list, params]    | deployment binry or directory. example -bin ~/my/project/bin/,~/my/project/bin.exe|
+|   -bin    [list, params]    | deployment binry or directory. example -bin /my/project/bin/,~/my/project/bin.exe|
 |   -binDir [params]          | folder with deployment binaries with recursive search. WARNING this flag support only 'so', 'dll' and 'exe' files. If you want deploy linux binary then use '-bin' flag |
 |   -qmlDir [params]          | qml datadir. for example -qmlDir ~/my/project/qml               |
 |   deploy-not-qt             | deploy all libs                                                 |
