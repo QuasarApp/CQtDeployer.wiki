@@ -8,4 +8,4 @@
 * [Description Console Qt Deployer](https://github.com/QuasarApp/Console-QtDeployer/wiki/Description-Console-Qt-Deployer)
 * [Options](https://github.com/QuasarApp/Console-QtDeployer/wiki/Options)
 * [Guide](https://github.com/QuasarApp/Console-QtDeployer/wiki/Guide)
-* [Build and Install](https://github.com/QuasarApp/Console-QtDeployer/wiki/Build)
+* [Build and Install](https://github.com/QuasarApp/Console-QtDeployer/wiki/Build-and-Install)
