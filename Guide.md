@@ -6,7 +6,7 @@ In this article we will look at how to properly collect all qt dependencies for 
 ### Why is this needed?
 
 There are several ways to build applications, the main ones are:
- * Static build
+* Static build
 Static assembly involves the creation of a binary, which will be all the necessary links to it. In other words, all that is needed for his work will lie in it. This approach is suitable for small console applications that have few dependencies, otherwise the size of the final binary will be extremely large.
 
 * Dynamic build
