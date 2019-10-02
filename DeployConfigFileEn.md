@@ -57,6 +57,6 @@ Where:
 ### Using of the deployment file.
  Use the flag -confFile [path to the file] to make cqtdeployer start reading the parameters from the file
 
-#### An example:
+#### Example:
 cqtdeployer -qmake ~/Qt/bin/qmake -confFile ./deploy.json
 
