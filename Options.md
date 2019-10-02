@@ -1,33 +1,48 @@
 ### How to use
 
-#### Usage: cqtdeployer <-bin    [params]> [options]
+#### Example: cqtdeployer <-bin    [params]> [options]
+
+#### cqtdeployer -bin myApp -qmlDir ~/MyAppProject/qml -qmake ~/Qt/5.12.4/gcc_64/bin/qmake clear
 
 #### Options:
 | Option                      | Descriptiion                                                    |
 |-----------------------------|-----------------------------------------------------------------|
-|   help / h                  | show help.                                                      |
-|   always-overwrite          | Copy files even if the target file exists.                      |
-|   -bin    [list, params]    | deployment binry or directory. example -bin /my/project/bin/,~/my/project/bin.exe|
-|   -binDir [params]          | folder with deployment binaries with recursive search. WARNING this flag support only 'so', 'dll' and 'exe' files. If you want deploy linux binary then use '-bin' flag |
-|   -qmlDir [params]          | qml datadir. for example -qmlDir ~/my/project/qml               |
-|   deploy-not-qt             | deploy all libs                                                 |
-|   -qmake  [params]          | qmake path. for example                                         |
-|                             | -qmake ~/Qt/5.11.1/gcc_64/bin/qmake                             |
-|   -ignore [list,params]     | ignore filter for libs                                          |
-|                             | for example -ignore libicudata.so.56,libicudata2.so.56          |
-|   clear                     | delete all old deploy data                                      |
-|  -runScript [params]        | set new name of out file (AppRun.sh by default and) (linux omly)|
-|                             | for example -runScript myApp.sh                                 |
-|  allQmlDependes             | This flag will force to extract all qml libraries.              |
-|                             | (not recommended, as it takes up a lot of memory)               |
-|  -libDir [list,params]      | set additional path for extralib of app                         |
-|                             | for example -libDir ~/myLib,~/newLibs                           |
-|  -extraPlugin [list,params] | set additional path for extraPlugin of app                      |
-|  -recursiveDepth [params]   | set Depth for recursive search of libs (default 0)              |
-|  -targetDir [params]        | set target Dir for binaryes (default is path of first target)   |
-|  verbose                    | show debug log                                                  |
+|   -bin    [list, params]    | Deployable file or folder. For example -bin ~/my/project/bin/,~/my/project/bin.exe|
+|   -binDir [params]          | A folder which includes deployable files (recursive search).    |
+|   -confFile [params]        | The path to the json file with all deployment configurations. Using this file, you can add the necessary options, thereby simplifying the command invocation in the console. However, the parameters in Kansol have a higher priority than in the file. |
+|   -qmlDir [params]          | Qml data dir. For example -qmlDir ~/my/project/qml              |
+|   -qmake  [params]          | Qmake path. For example                                         |
+|                             | -qmake ~/Qt/5.14.0/gcc_64/bin/qmake                             |
+|   -ignore [list,params]     | The list of libs to ignore.                                     |
+|                             | For example -ignore libicudata.so.56,libicudata2.so.56          |
+|   -ignoreEnv [list,params]  | The list of the environment to ignore.                          |
+|                             | For example -ignoreEnv /bad/dir,/my/bad/Dir                     |
+|   -libDir [list,params]     | Sets additional paths for extra libs of an app.                 |
+|                             | For example -libDir ~/myLib,~/newLibs                           |
+|   -extraPlugin [list,params]| Sets an additional path to extraPlugin of an app                |
+|   -recursiveDepth [params]  | Sets the Depth of recursive search of libs (default 0)          |
+|   -targetDir [params]       | Sets target directory(by default it is the path to the first deployable file)|
+|   -verbose [0-3]            | Shows debug log                                                 |
+|  -qmlOut [params]           | Sets path to qml out directory                                  |
+|  -libOut [params]           | Sets path to libraries out directory                            |
+|  -trOut [params]            | Sets path to translations out directory                         |
+|  -pluginOut [params]        | Sets path to plugins out directory                              |
+|  -binOut [params]           | Sets path to binary out directory                               |
+|   deploySystem              | Deploys all libraries                                           |
+|   clear                     | Deletes deployable files of the previous session.               |
+|   force-clear               | Deletes the destination directory before deployment.            |
+|                             | For example -runScript myApp.sh                                 |
+|   allQmlDependes            | Extracts all the qml libraries.                                 |
+|                             | (not recommended, as it takes great amount of computer memory)  |
+|   version / v               | Shows compiled version                                          |
+|   help / h                  | Shows help.                                                     |
+|   deploySystem-with-libc    | deploy all libs libs (only linux)                               |
+|   noStrip                   | Skips strip step                                                |
+|   noTranslations            | Skips the translations files.                                   |
+|                             | It doesn't work without qmake and inside a snap package         |
+|   noOverwrite               | Prevents replacing existing files.                              |
+|   v / version               | Shows compiled version                                          |
 
 
 
-#### Example: cqtdeployer -bin myApp -qmlDir ~/MyAppProject/qml -qmake ~/Qt/5.11.1/gcc_64/bin/qmake clear
-
+#### Example: cqtdeployer -bin myApp -qmlDir ~/MyAppProject/qml -qmake ~/Qt/5.12.4/gcc_64/bin/qmake clear
