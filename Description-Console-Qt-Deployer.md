@@ -1,4 +1,4 @@
-## What is Console Qt Deployer
+## What is CQtDeployer
 The Console QtDeployer is console veriosn of the [QtDeployer](https://quasarapp.github.io/QtDeployer/).
 
 Key differences of this program:
