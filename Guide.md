@@ -14,7 +14,7 @@ It differs from static in that only the source code of your application will be 
 
 ### Now a little description.
 
-Console-QtDeployer is a simple utility similar to [windeployqt](http://doc.qt.io/qt-5/windows-deployment.html) and [macdeployqt](http://doc.qt.io/qt-5/osx-deployment.html). But unlike analogs, it has a much more flexible interface (launch flags) and higher speed, besides it supports 2 windows and linux platforms, which means that now we can build dependencies for windows on Linux and vice versa.
+CQtDeployer is a simple utility similar to [windeployqt](http://doc.qt.io/qt-5/windows-deployment.html) and [macdeployqt](http://doc.qt.io/qt-5/osx-deployment.html). But unlike analogs, it has a much more flexible interface (launch flags) and higher speed, besides it supports 2 windows and linux platforms, which means that now we can build dependencies for windows on Linux and vice versa.
 
 ### Let's take an example.
 
@@ -76,7 +76,7 @@ If we try to start the application, right after the build we get an error:
 ```
 
 From similar texts, we see that the application depends on the GUI qt libraries and qml libraries. Search and build all resources (libraries and plugins) will take a lot of time.
-To save time and effort, we will use the CQtDeployer utility (you can download it [here] (https://github.com/QuasarApp/Console-QtDeployer/releases))
+To save time and effort, we will use the CQtDeployer utility (you can download it [here] (https://github.com/QuasarApp/CQtDeployer/releases))
 or install in Snap Store
 
 [! [Download from the Snap Store](https://snapcraft.io/static/images/badges/ru/snap-store-black.svg)] (https://snapcraft.io/cqtdeployer)

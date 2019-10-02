@@ -7,7 +7,7 @@
  - from qtCreator
 
 ## Install 
-You can download the latest version of the application [here](https://github.com/QuasarApp/Console-QtDeployer/releases).
+You can download the latest version of the application [here](https://github.com/QuasarApp/CQtDeployer/releases).
 
 ### Snap 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/cqtdeployer)
