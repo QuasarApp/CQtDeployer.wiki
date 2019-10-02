@@ -1,5 +1,5 @@
 ## What is CQtDeployer
-The Console QtDeployer is console veriosn of the [QtDeployer](https://quasarapp.github.io/QtDeployer/).
+The CQtDeployer is console veriosn of the [QtDeployer](https://quasarapp.github.io/QtDeployer/).
 
 Key differences of this program:
 * Performance: this program deploys the application several times faster (up to 10 seconds)
