@@ -1,4 +1,4 @@
-# Welcome to the Console Qt Deployer!
+# Welcome to the "C Qt Deployer"!
 # ![Logo](https://raw.githubusercontent.com/QuasarApp/CQtDeployer/master/res/icon.png)
 
 ***************************
