@@ -27,9 +27,6 @@ The purpose of file is to simplify the cqtdeployer's call and move some of the p
 
 #### Limitations in version 1.3
 
-
-* All the paths in the file should be relative to the file itself. For example, the path /usr/lib/ will be read as path/to/confFile/usr/lib/,
-* It's better not to use the parameter -qmake if it doesn't exist in the project.
 * The parameter ignore should not contain separators '/' since it can be mistakenly perceived as a path. It will be changed during the deployment process.In the result cqtdeployer wil fail to function in a normal manner.
 This list will decrease over time.
 
