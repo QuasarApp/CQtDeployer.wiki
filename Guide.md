@@ -76,13 +76,14 @@ If we try to start the application, right after the build we get an error:
 ```
 
 From similar texts, we see that the application depends on the GUI qt libraries and qml libraries. Search and build all resources (libraries and plugins) will take a lot of time.
-To save time and effort, we will use the CQtDeployer utility (you can download it [here] (https://github.com/QuasarApp/CQtDeployer/releases))
+To save time and effort, we will use the CQtDeployer utility (you can download it [here](https://github.com/QuasarApp/CQtDeployer/releases))
+
 or install in Snap Store
 
-[! [Download from the Snap Store](https://snapcraft.io/static/images/badges/ru/snap-store-black.svg)] (https://snapcraft.io/cqtdeployer)
-`` bash
+[![Download from the Snap Store](https://snapcraft.io/static/images/badges/ru/snap-store-black.svg)](https://snapcraft.io/cqtdeployer)
+``` bash
 cqtdeployer -bin myApp -qmake /media/D/Qt/5.12.3/gcc_64/bin/qmake -qmlDir ./
-`` `
+```
 
 After executing this command, you will receive a fully ready application for work with a ready launcher, which will set up all the necessary environments for your application to work on all machines running Linux.
 
