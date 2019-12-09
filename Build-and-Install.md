@@ -8,7 +8,7 @@
      - Example: ~/Qt/5.14.0/gcc_64/bin/qmake -r
 - make -j$(nproc)
 - make deploy 
-     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
+     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.run
 
 ## Build for Windows (CMD)
@@ -23,12 +23,12 @@
      - Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
 - migw32-make.exe -j$(nproc)
 - migw32-make.exe deploy
-     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
+     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.exe
 
 
 ## Install 
-You can download the latest version of the application [here](https://github.com/QuasarApp/Console-QtDeployer/releases).
+You can download the latest version of the application [here](https://github.com/QuasarApp/CQtDeployer/releases).
 
 ### Snap 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/cqtdeployer)
