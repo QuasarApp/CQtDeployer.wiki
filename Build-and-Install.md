@@ -21,3 +21,10 @@
 - migw32-make.exe -j$(nproc)
 - migw32-make.exe deploy #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.exe
+
+
+## Install 
+You can download the latest version of the application [here](https://github.com/QuasarApp/Console-QtDeployer/releases).
+
+### Snap 
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/cqtdeployer)
