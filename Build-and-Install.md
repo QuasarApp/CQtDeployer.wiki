@@ -4,9 +4,11 @@
 - cd CQtDeployer
 - git submodule update --init --recursive
 - qmake -r
-        Here you must definitely call the qmake that was loaded from the 1st item. Example: ~/Qt/5.14.0/gcc_64/bin/qmake -r
+     - Here you must definitely call the qmake that was loaded from the 1st item.
+     - Example: ~/Qt/5.14.0/gcc_64/bin/qmake -r
 - make -j$(nproc)
-- make deploy #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
+- make deploy 
+     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.run
 
 ## Build for Windows (CMD)
@@ -15,11 +17,13 @@
 - cd CQtDeployer
 - git submodule update --init --recursive
 - SET PATH=C:/Qt/Tools/mingw730_64/bin;%PATH%
-          It is important to set up the qt environment.
+     - It is important to set up the qt environment.
 - qmake.exe -r
-          Here you must definitely call the qmake that was loaded from the 1st item. Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
+     - Here you must definitely call the qmake that was loaded from the 1st item.
+     - Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
 - migw32-make.exe -j$(nproc)
-- migw32-make.exe deploy #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
+- migw32-make.exe deploy
+     - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/Console-QtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.exe
 
 
