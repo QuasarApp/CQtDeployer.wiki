@@ -12,9 +12,73 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 ## Description of values in the table
 
 * **-binDir [params]** - option without array support.
-* **-bin [params, list]** - option with support for arrays. The delimiter used is ','.
-* **-libOut [target1;path,path]** - parameter with support for selecting the target for which the flag value is set. As a separator, use ';'. Please note that the rule described above is used to enumerate parameter values. The last parameter does not have a target value, this means that this value will be set for all non-configured targets by default.
+* **-bin [params,list]** - option with support for arrays. The delimiter used is ','.
+* **-libOut [package;path,path]** - parameter with support for selecting the package for which the flag value is set. As a separator, use ';'. Please note that the rule described above is used to enumerate parameter values. The last parameter does not have a package value, this means that this value will be set for all non-configured packages by default.
 * **clear** - flag
+
+## Параметры:
+
+### Флаги
+| Option                      | Descriptiion                                              |
+|-----------------------------|-----------------------------------------------------------|
+|   init                      | will initialize cqtdeployer.json file (configuration file)|
+|                             | For example: "cqtdeployer init" - for initialize single package configuration|
+|                             | "cqtdeployer -init multiPackage" - for initialize multi package configuration|
+|   help / h                  | Shows help.                                               |
+|   clear                     | Deletes deployable files of the previous session.
+|   force-clear               | Deletes the destination directory before deployment.      |
+|   noStrip                   | Skips strip step                                          |
+|   noTranslations            | Skips the translations files.                             |
+|                             | It doesn't work without qmake and inside a snap package   |
+|   noOverwrite               | Prevents replacing existing files.                              |
+|   noCheckRPATH              | Disables automatic search of paths to qmake in executable files.|
+|   noCheckPATH               | Disables automatic search of paths to qmake in system PATH.     |
+|   v / version               | Shows compiled version                                          |
+|   extractPlugins            | This flag will cause cqtdeployer to retrieve dependencies from plugins. Starting with version 1.4, this option has been disabled by default, as it can add low-level graphics libraries to the distribution, which will not be compatible with equipment on users' hosts. |
+|   allQmlDependes            | Extracts all the qml libraries.                                 |
+|                             | (not recommended, as it takes great amount of computer memory)  |
+|  -qif [params]              | Create the QIF installer for deployement programm"              |
+|                             | Example: cqtdeployer qif" },                              |
+|   deploySystem              | Deploys all libraries  (do not work in snap )                                        |
+|   deploySystem-with-libc    | deploy all libs libs (only linux) (do not work in snap )                              |
+|                             |                                                    |
+### Параметры развертывания:
+| Option                      | Descriptiion                                              |
+|  -bin    [list, params]     | Развертываемый файл или папка. пример -bin ~/my/project/bin/,~/my/project/bin.exe|
+|  -binDir [params]           | Папка с развертываемыми файлами (с рекурсивным поиском).  |
+|  -confFile [params]         | Путь к файлу json со всеми конфигурациями развертывания. С помощью этого файла можно добавить нужные опции, тем самым упрастить вызов комманды в консоле. Однако пораметры в кансоле имеют больший приоритет чем в файле. Для получения дополнительной информации об этом флаге см. [Вики](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileRu) |
+|  -qmlDir [params]           | Папка qml. пример -qmlDir ~/my/project/qml                |
+|  -qmake  [params]           | Путь к qmake. пример                                      |
+|                             | -qmake ~/Qt/5.14.0/gcc_64/bin/qmake                       |
+|  -ignore [list,params]      | Список библиотек для игнорирования                        |
+|                             | Пример -ignore libicudata.so.56,libicudata2.so.56         |
+|  -ignoreEnv [list,params]   | Список путей для игнорирования.                           |
+|                             | Пример -ignoreEnv /bad/dir,/my/bad/Dir                    |
+|  -libDir [list,params]      | Устанавливает дополнительные пути к библиотекам           |
+|                             | Пример -libDir ~/myLib,~/newLibs                          |
+|  -extraLibs [list,params]   | Устанавливает маску имени библиотеки, для принудительного копирования, Пример  "-extraLib mySql" - заставит скопировать в папку с проектом все библиотеки чии имена содержат mySql. Данная опция чуствительна к регистру.  |
+|  -customScript [scriptCode] | Установит дополнительный код в скрипты запуска.           |
+|  -extraPlugin [list,params] | Устанавливает дополнительный путь для extraPlugin приложения|
+|  -recursiveDepth [params]   | Устанавливает глубину поиска библиотек (по умолчанию 0)   |
+|  -targetDir [params]        | Устанавливает целевой каталог (по умолчанию это путь к первому развертываемому файлу)|
+|  -verbose [0-3]             | Показывает дебаг лога                                     |
+
+## Параметры управлениями пакетами:
+| Option                      | Descriptiion                                              |
+|-----------------------------|-----------------------------------------------------------|
+|  -targetpackage [package;tar1,package;tar2]| Устанавливает префикс для выбранной цели (по умолчанию это значение пустое)|
+|  -qmlOut [package;path,path] | Установит путь к папке с qml                              |
+|  -libOut [package;path,path] | Установит путь к папке с зависимостями                    |
+|  -trOut [package;path,path]  | Установит путь к папке с файламми переводов               |
+|  -pluginOut [package;path,path]| Установит путь к папке с плагинами                      |
+|  -binOut [package;path,path] | Установит путь к папке с исполняемыми файлами             |
+|  -recOut [package;path,path] | Установит путь к папке с ресурсами                        |
+|  -name [package;val,val]     | Установит имя префиксу. Если указать значение без префикса, то значение будет установленно префиксу по умолчанию. |
+|  -description [package;val,val] | Установит описание префиксу                            |
+|  -deployVersion [package;val,val]| Установит версию префиксу                            |
+|  -releaseDate [package;val,val] | Установит дату выпуска префиксу                        |
+|  -icon [package;val,val]     | Установит путь к иконке или логотипу префиксу             |
+|  -publisher [package;val,val]| Установит Издательство (автора) префиксу                  |
 
 
 ## Options:
@@ -65,7 +129,6 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |   allQmlDependes            | Extracts all the qml libraries.                                 |
 |                             | (not recommended, as it takes great amount of computer memory)  |
 |   version / v               | Shows compiled version                                          |
-|   help / h                  | Shows help.                                                     |
 |   deploySystem-with-libc    | deploy all libs libs (only linux)                               |
 |   noStrip                   | Skips strip step                                                |
 |   noTranslations            | Skips the translations files.                                   |
