@@ -21,7 +21,7 @@
 - qmake.exe -r
      - Here you must definitely call the qmake that was loaded from the 1st item.
      - Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
-- migw32-make j 8
+- migw32-make j8
 - migw32-make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.exe

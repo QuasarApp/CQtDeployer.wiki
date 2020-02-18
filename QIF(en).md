@@ -20,25 +20,26 @@ Where:
 * **qif** - option for use qt installer framework with default template.
 
 
-``` bash
-    cqtdeployer ... -qif path/to/my/template/folder
-```
+By default, cqtdeployer will create an installation file with one package in which your entire distribution kit will lie.
+If you want to configure it, you should use [Controll of packages options](Options.md)
+To create a new package, use the -targetPackage [package; tar1] option
+
 
 Where:
-* **...** - is list of other options.
-* **-qif** - option for use qt installer framework with custom template available in path/to/my/template/folder.
-* **path/to/my/template/folder** - path to  template folder.
 
-### Qt Install Template.
+* **package** - it is package name
+* **tar1** - it is name of the target that should be included in this package.
 
-**Qt Install Template** - is forder with configuration and packages information of installer.
-The configuration info should be in the config folder. for information about configuration see [qt documentation](https://doc.qt.io/qtinstallerframework/ifw-globalconfig.html)
-Each package in package's folder should exist in a separate subfolder and contain meta-information
-If there is only 1 package CQtDeployer deploys all the targets in one package.
-If there are several targets, the packages should be named like the deployed targets.
-In this situation, CQtDeployer deploys every target in a separate package.
-If the target's names don't identical with the the package names the targets will be deployed in the first package.
-Packages will be sorted by name.
+Or you can describe packages in [configuration file](DeployConfigFileEn.md)
 
 
-For more information about packages see [qt documentantion](https://doc.qt.io/qtinstallerframework/ifw-component-description.html)
+```json
+{
+"targetPackage": [
+    [
+        "package",
+        "tar1"
+    ]
+],
+}
+```

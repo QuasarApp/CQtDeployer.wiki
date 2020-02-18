@@ -14,7 +14,7 @@ It differs from static in that only the source code of your application will be 
 
 ### Now a little description.
 
-CQtDeployer is a simple utility similar to [windeployqt](http://doc.qt.io/qt-5/windows-deployment.html) and [macdeployqt](http://doc.qt.io/qt-5/osx-deployment.html). But unlike analogs, it has a much more flexible interface (launch flags) and higher speed, besides it supports 2 windows and linux platforms, which means that now we can build dependencies for windows on Linux and vice versa.
+The CQtDeployer is application for extract all depends library of executable and create launch script for your application.
 
 ### Let's take an example.
 

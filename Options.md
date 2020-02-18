@@ -14,7 +14,7 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 * **-binDir [params]** - option without array support.
 * **-bin [params,list]** - option with support for arrays. The delimiter used is ','.
 * **-libOut [package;path,path]** - parameter with support for selecting the package for which the flag value is set. As a separator, use ';'. Please note that the rule described above is used to enumerate parameter values. The last parameter does not have a package value, this means that this value will be set for all non-configured packages by default.
-* **clear** - flag
+* **clear** - boolean option
 
 ## Options:
 
