@@ -37,7 +37,7 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |   extractPlugins            | This flag will cause cqtdeployer to retrieve dependencies from plugins. Starting with version 1.4, this option has been disabled by default, as it can add low-level graphics libraries to the distribution, which will not be compatible with equipment on users' hosts. |
 |   allQmlDependes            | Extracts all the qml libraries.                                 |
 |                             | (not recommended, as it takes great amount of computer memory)  |
-|  -qif [params]              | Create the QIF installer for deployement programm"              |
+|   qif                       | Create the QIF installer for deployement programm"              |
 |                             | Example: cqtdeployer qif" },                              |
 |   deploySystem              | Deploys all libraries  (do not work in snap )                                        |
 |   deploySystem-with-libc    | deploy all libs libs (only linux) (do not work in snap )                              |
