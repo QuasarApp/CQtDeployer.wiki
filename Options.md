@@ -73,12 +73,12 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |  -pluginOut [package;path,path]| Sets path to plugins out directory                            |
 |  -binOut [package;path,path] | Sets path to binary out directory                               |
 |  -recOut [package;path,path] | Sets path to recurses out directory                             |
-|  -name [package;val,val]     | Sets name for prefix. If this if you do not specify a prefix, the value will be assigned to the default prefix ("")|
-|  -description [package;val,val] | Sets description for prefix                                  |
-|  -deployVersion [package;val,val] | Sets version for prefix                                    |
-|  -releaseDate [package;val,val] | Sets release date for prefix                                 |
-|  -icon [package;val,val]     | Sets path to icon for prefix                                    |
-|  -publisher [package;val,val]| Sets publisher for prefix                                       |
+|  -name [package;val,val]     | Sets name for package. If this if you do not specify a package, the value will be assigned to the default package ("")|
+|  -description [package;val,val] | Sets description for package                                  |
+|  -deployVersion [package;val,val] | Sets version for package                                    |
+|  -releaseDate [package;val,val] | Sets release date for package                                 |
+|  -icon [package;val,val]     | Sets path to icon for package                                    |
+|  -publisher [package;val,val]| Sets publisher for package                                       |
 
 
 
