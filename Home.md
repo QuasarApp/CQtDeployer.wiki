@@ -12,3 +12,4 @@
 * [Example](https://github.com/QuasarApp/CQtDeployer/tree/master/examples/TestQMLWidgets)
 * [Deploy file](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)
 * [Packing](Packing(en).md)
+* [Change log page](ChangelogEn.md)
