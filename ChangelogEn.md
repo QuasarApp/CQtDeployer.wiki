@@ -2,6 +2,7 @@
 
 ## CQtDeployer 1.4.0
 ### Fixes
+- Fixed The help output in the console, now the actual size of the console is recounted before the output, which allows you to correctly transfer text.
 - Fixed work with the deployment of Qt plugins. Now plug-ins do not extract all system dependencies, but only qt. Extract system dependencies caused applications to crash due to incompatible plugin libraries.
 - Minor bug fixes and improvements.
 
