@@ -34,6 +34,9 @@
 - releaseDate -  sets the release date of the package.
 - icon -  sets the package icon.
 - publisher - sets the publisher of the package.
+- qifStyle - Sets the path to the CSS style file or sets the default style. Available styles: quasar
+- qifBanner - Sets path to the banner png file.
+- qifLogo - Sets path to the logo png file.
 
 ## CQtDeployer 1.3.2
 - Fixed #218 (The CQtDeployer adding sh scripts for target libraries.)

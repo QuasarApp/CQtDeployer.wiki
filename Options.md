@@ -80,6 +80,12 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |  -icon [package;val,val]     | Sets path to icon for package                                    |
 |  -publisher [package;val,val]| Sets publisher for package                                       |
 
+## QtInstallFramework options:
+| Option                      | Descriptiion                                              |
+|-----------------------------|-----------------------------------------------------------|
+|  -qifStyle [path/to/style.css]| Sets the path to the CSS style file or sets the default style. Available styles: quasar |
+|  -qifBanner [path/to/banner.png]| Sets path to the banner png file.                                      |
+|  -qifLogo [path/to/logo.png]| Sets path to the logo png file.                                |
 
 
 #### Example: cqtdeployer -bin myApp -qmlDir ~/MyAppProject/qml -qmake ~/Qt/5.14.1/gcc_64/bin/qmake clear
