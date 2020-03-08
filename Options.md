@@ -22,8 +22,9 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 | Option                      | Descriptiion                                              |
 |-----------------------------|-----------------------------------------------------------|
 |   init                      | will initialize cqtdeployer.json file (configuration file)|
-|                             | For example: "cqtdeployer init" - for initialize single package configuration|
-|                             | "cqtdeployer -init multiPackage" - for initialize multi package configuration|
+|                             | For example: "cqtdeployer init" - for initialize base package configuration|
+|                             | "cqtdeployer -init multi" - for initialize multi package configuration|
+|                             | "cqtdeployer -init single" - for initialize single package configuration |
 |   help / h                  | Shows help.                                               |
 |   clear                     | Deletes deployable files of the previous session.
 |   force-clear               | Deletes the destination directory before deployment.      |

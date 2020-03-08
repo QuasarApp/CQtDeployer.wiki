@@ -195,7 +195,7 @@ The purpose of file is to simplify the cqtdeployer's call and move some of the p
 
 #### The first method
 1. Call `cqtdeployer init` to initialize the file for a single-package application.
-    Or `cqtdeployer -init multiPackage` to initialize the file for a project with multiple packages.
+    Or `cqtdeployer -init multi` to initialize the file for a project with multiple packages.
 2. Open CQtDeployer.json and edit it to fit your needs.
 3. Call 'cqtdeployer' in the directory with the file 'CQtDeployer.json', or specify the path to it using the flag '-confFile path/to/my/CQtDeployer.json'
 

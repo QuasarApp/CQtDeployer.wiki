@@ -19,7 +19,7 @@
 - Added support for Qt libraries from Linux distributions repositories.
 
 ### New options
-- init - will initialize cqtdeployer.json file (configuration file). For example: "cqtdeployer init" - to initialize the configuration of a single package. "cqtdeployer -init multiPackage" - to initialize the configuration of several packages.
+- init - will initialize cqtdeployer.json file (configuration file). For example: "cqtdeployer init" - to initialize the configuration of a base package. "cqtdeployer -init multi" - to initialize the configuration of several packages.
 - noCheckRPATH - disables the automatic search for paths to qmake in executable files (Linux only).
 - noCheckPATH - disables the automatic search for paths to qmake in the system environment.
 - extractPlugins - forces to extract all plug-in dependencies.
