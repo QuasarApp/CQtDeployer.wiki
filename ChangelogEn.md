@@ -17,6 +17,8 @@
 - Added support for RPATH for Linux. Now cqtdeployer can independently determine the necessary qmake to deploy the application.
 - Added support for finding the required dependency by library name.
 - Added support for Qt libraries from Linux distributions repositories.
+- Added new alias for the run command (cqt and cqtdeployer.cqt) for fast deploy of applications.
+- Added support the native name of command for windows. Now you can run a cqtdeployer from cqtdeployer commnad in cmd and powershell.
 
 ### New options
 - init - will initialize cqtdeployer.json file (configuration file). For example: "cqtdeployer init" - to initialize the configuration of a base package. "cqtdeployer -init multi" - to initialize the configuration of several packages.
