@@ -29,7 +29,7 @@
 }
 ```
 
-Read more about cqtdeployer options in the [options] (Options.md) section.
+Read more about cqtdeployer options in the [options] (Options) section.
 
 Examples of the contents of this file:
 

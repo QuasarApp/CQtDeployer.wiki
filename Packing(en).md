@@ -5,4 +5,4 @@
 * Manual
 
 ## Available packages
-* [Qt Install Framework] (https://github.com/QuasarApp/CQtDeployer/wiki/QIF(en) .md)
+* [Qt Install Framework] (https://github.com/QuasarApp/CQtDeployer/wiki/QIF(en) )
