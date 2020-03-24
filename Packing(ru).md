@@ -5,4 +5,4 @@
 * Ручная
 
 ## Доступные пакеты
-* [Qt Install Framework](QIF(ru).md)
+* [Qt Install Framework](https://github.com/QuasarApp/CQtDeployer/wiki/QIF(ru).md)
