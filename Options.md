@@ -46,8 +46,8 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 ### Deploy options:
 | Option                      | Descriptiion                                              |
 |-----------------------------|-----------------------------------------------------------|
-|   -bin [list, params]       | Deployable file or folder. For example -bin               | 
-|                             |~/my/project/bin/,~/my/project/bin.exe                     |
+|   -bin [list, params]       | Deployable file or folder.                | 
+|                             | For example -bin ~/my/project/bin/,~/my/project/bin.exe     |
 |   -binDir [params]          | A folder which includes deployable files (recursive search).    |
 |   -confFile [params]        | The path to the json file with all deployment configurations.|
 |                             | Using this file, you can add the necessary options, |
