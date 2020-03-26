@@ -53,8 +53,7 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |                             | Using this file, you can add the necessary options, |
 |                             | thereby simplifying  in the command invocation the console. |
 |                             | However, the parameters in Kansol have a higher priority than in the file.|
-|                             | For more info about this flag see                                       |
-|                             | [wiki](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)|
+|                             | For more info about this flag see [wiki](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)                           |
 |   -qmlDir [params]          | Qml data dir. For example -qmlDir ~/my/project/qml              |
 |   -qmake  [params]          | Qmake path. For example                                         |
 |                             | -qmake ~/Qt/5.14.0/gcc_64/bin/qmake                             |
