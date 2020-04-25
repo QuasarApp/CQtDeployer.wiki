@@ -1,5 +1,26 @@
 # Chnage log for all versions of the CQtDeployer.
 
+## CQtDeployer 1.4.2
+
+- fixed #337 (error generate installer with custom name)
+- fixed #338 (windows version collect pdb files)
+- fixed #339 (error of show all help messages)
+- fixed #340 (cqdeployer don't added a targets dirs into "ignore")
+- fixed #341 (The clear option don't delete old installer)
+
+### Fixes
+- Fixed Not deploying platformthemes (#324)
+- Fixed create shortcuts on windows (#322)
+- Minor improvements and fixes
+
+## CQtDeployer 1.4.1
+
+### Fixes
+- Fixed Not deploying platformthemes (#324)
+- Fixed create shortcuts on windows (#322)
+- Minor improvements and fixes
+
+
 ## CQtDeployer 1.4.0
 ### Fixes
 - Fixed The help output in the console, now the actual size of the console is recounted before the output, which allows you to correctly transfer text.
