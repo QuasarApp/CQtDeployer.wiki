@@ -40,14 +40,20 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |                             | (not recommended, as it takes great amount of computer memory)  |
 |   qif                       | Create the QIF installer for deployement programm"              |
 |                             | Example: cqtdeployer qif" },                              |
-|   deploySystem              | Deploys all libraries  (do not work in snap )                                        |
-|   deploySystem-with-libc    | deploy all libs libs (only linux) (do not work in snap )                              |
-|                             |                                                    |
+|   deploySystem              | Deploys all libraries  (do not work in snap )                   |                   
+|   deploySystem-with-libc    | deploy all libs libs (only linux) (do not work in snap )        |
+
 ### Deploy options:
 | Option                      | Descriptiion                                              |
-|   -bin    [list, params]    | Deployable file or folder. For example -bin ~/my/project/bin/,~/my/project/bin.exe|
+|-----------------------------|-----------------------------------------------------------|
+|   -bin [list, params]       | Deployable file or folder.                | 
+|                             | For example -bin ~/my/project/bin/,~/my/project/bin.exe     |
 |   -binDir [params]          | A folder which includes deployable files (recursive search).    |
-|   -confFile [params]        | The path to the json file with all deployment configurations. Using this file, you can add the necessary options, thereby simplifying the command invocation in the console. However, the parameters in Kansol have a higher priority than in the file. For more info about this flag see [wiki](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)                              |
+|   -confFile [params]        | The path to the json file with all deployment configurations.|
+|                             | Using this file, you can add the necessary options, |
+|                             | thereby simplifying  in the command invocation the console. |
+|                             | However, the parameters in Kansol have a higher priority than in the file.|
+|                             | For more info about this flag see [wiki](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)                           |
 |   -qmlDir [params]          | Qml data dir. For example -qmlDir ~/my/project/qml              |
 |   -qmake  [params]          | Qmake path. For example                                         |
 |                             | -qmake ~/Qt/5.14.0/gcc_64/bin/qmake                             |
@@ -57,8 +63,10 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |                             | For example -ignoreEnv /bad/dir,/my/bad/Dir                     |
 |   -libDir [list,params]     | Sets additional paths for extra libs of an app.                 |
 |                             | For example -libDir ~/myLib,~/newLibs                           |
-|   -extraLibs [list,params]  | Sets the mask of the library name for forced copying. Example: "-extraLib mySql" - forces to copy all libraries whose names contain mySql to the project folder. This option is case sensitive. |
-|  -customScript [scriptCode] | Insert extra code inTo All run script.                          |
+|   -extraLibs [list,params]  | Sets the mask of the library name for forced copying.           |
+|                             | Example: "-extraLib mySql" - forces to copy all libraries whose |
+|                             |names contain mySql to the project folder. This option is case sensitive. |
+|   -customScript [scriptCode]| Insert extra code inTo All run script.                          |
 |   -extraPlugin [list,params]| Sets an additional path to extraPlugin of an app                |
 |   -recursiveDepth [params]  | Sets the Depth of recursive search of libs (default 0)          |
 |   -targetDir [params]       | Sets target directory(by default it is the path to the first deployable file)|
