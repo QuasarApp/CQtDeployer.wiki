@@ -1,5 +1,14 @@
 # Chnage log for all versions of the CQtDeployer.
 
+## CQtDeployer 1.4.3
+### New features
+- added support recursive ignore for ignoreEnvirement #356
+
+### New options
+- noRecursiveiIgnoreEnv - Disables recursive ignore for ignoreEnv option.
+
+
+
 ## CQtDeployer 1.4.2
 ### Fixes
 
