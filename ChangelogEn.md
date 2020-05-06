@@ -1,6 +1,9 @@
 # Chnage log for all versions of the CQtDeployer.
 
 ## CQtDeployer 1.4.3
+### Fixes
+- Fixed display of the application downloaded from the snap store and installers in the ubuntu 20.04 application settings menu
+
 ### New features
 - added support recursive ignore for ignoreEnvirement #356
 
