@@ -7,8 +7,9 @@
      - Here you must definitely call the qmake that was loaded from the 1st item.
      - Example: ~/Qt/5.14.0/gcc_64/bin/qmake -r
 - make -j$(nproc)
-- make deploy 
+- make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
+     - ##### If you are building cqtdeployer using qt from your OS repository, use only the cqtdeployer installed from the github installer. The fact is that the snap package does not have access to system libraryes.
 - ./Distro/CQtDeployerInstaller.run
 
 ## Build for Windows (CMD)
@@ -21,11 +22,10 @@
 - qmake.exe -r
      - Here you must definitely call the qmake that was loaded from the 1st item.
      - Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
-- migw32-make j8
+- migw32-make -j8
 - migw32-make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
 - ./Distro/CQtDeployerInstaller.exe
-
 
 ## Install 
 You can download the latest version of the application [here](https://github.com/QuasarApp/CQtDeployer/releases).
