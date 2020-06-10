@@ -1,5 +1,5 @@
 # Welcome to the "C Qt Deployer"!
-# ![Logo](https://user-images.githubusercontent.com/12465465/84260878-6ed6d700-ab23-11ea-820a-25226d51e4b3.png)
+# ![Logo](https://user-images.githubusercontent.com/12465465/84260921-844c0100-ab23-11ea-9a0c-a31940fe5927.png)
 
 ***************************
 
