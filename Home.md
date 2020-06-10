@@ -1,5 +1,5 @@
 # Welcome to the "C Qt Deployer"!
-# ![Logo](https://raw.githubusercontent.com/QuasarApp/CQtDeployer/master/res/icon.png)
+# ![Logo](https://user-images.githubusercontent.com/12465465/84260878-6ed6d700-ab23-11ea-820a-25226d51e4b3.png)
 
 ***************************
 
