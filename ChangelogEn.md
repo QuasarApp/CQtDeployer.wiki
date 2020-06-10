@@ -1,5 +1,12 @@
 # Chnage log for all versions of the CQtDeployer.
 
+
+## CQtDeployer 1.4.4
+
+### New options
+- qifFromSystem - force use system binarycreator tool of qif from path or qt.
+
+
 ## CQtDeployer 1.4.3
 ### Fixes
 - Fixed display of the application downloaded from the snap store and installers in the ubuntu 20.04 application settings menu
