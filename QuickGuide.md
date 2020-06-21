@@ -42,7 +42,7 @@ How to deploy project with cqtdeployer.
 
 ## Extra options
 
-If you use extra libraries. just add path for cqtdeployer to used libs.
+If you use extra libraries, just add path for cqtdeployer to used libs.
 ``` bash
 cqtdeployer -bin myexecutable -libDir /PathToMyExtraLibs 
 ```
