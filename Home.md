@@ -8,7 +8,7 @@
 * [Description CQtDeployer](https://github.com/QuasarApp/CQtDeployer/wiki/Description)
 * [Options](https://github.com/QuasarApp/CQtDeployer/wiki/Options)
 * [Guide](https://github.com/QuasarApp/CQtDeployer/wiki/Guide)
-* [Quick guide](quickguide.md)
+* [Quick guide](./quickguide.md)
 * [Build and Install](https://github.com/QuasarApp/CQtDeployer/wiki/Build-and-Install)
 * [Example](https://github.com/QuasarApp/CQtDeployer/tree/master/examples/TestQMLWidgets)
 * [Deploy file](https://github.com/QuasarApp/CQtDeployer/wiki/DeployConfigFileEn)
