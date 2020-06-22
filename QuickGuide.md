@@ -37,7 +37,7 @@ How to deploy project with cqtdeployer.
 
     * For crossplatform build (Linux -> Windows)
     ``` bash
-    cqtdeployer -bin myexecutable.exe -qmake ~/crossbuildet-Qt/5.15.0/min_gw/bin/qmake.exe
+    cqtdeployer -bin myexecutable.exe -qmake ~/crossbuildet-Qt/5.15.0/min_gw/bin/qmake
     ```
 
 ## Extra options
