@@ -47,7 +47,7 @@ If you use extra libraries, just add path for cqtdeployer to used libs.
 cqtdeployer -bin myexecutable -libDir /PathToMyExtraLibs 
 ```
 
-If you want find libraryes recursive from libDir path, just add recursiveDepth option.
+If you want find libraries recursively from libDir path, just add recursive Depth option.
 ``` bash
 cqtdeployer -bin myexecutable -libDir /PathToMyExtraLibs -recursiveDepth 5
 ```
@@ -57,7 +57,7 @@ If you application use qml, just add qmlDir option
 cqtdeployer -bin myexecutable -libDir /PathToMyExtraLibs -recursiveDepth 5 -qmlDir /path/to/my/qml/sources
 ```
 
-If you want create simple installer for you application just add qif option.
+If you want create simple installer for your application just add gif option.
 ```
 cqtdeployer -bin myexecutable -libDir /PathToMyExtraLibs -recursiveDepth 5 -qmlDir /path/to/my/qml/sources qif
 ```
