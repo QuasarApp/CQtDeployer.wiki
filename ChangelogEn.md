@@ -1,6 +1,24 @@
 # Chnage log for all versions of the CQtDeployer.
 
 
+## CQtDeployer 1.4.5
+### Corrections
+- Optimized project deployment performance. 60% faster.
+- Optimized output size of distributions. Size reduced by 25%.
+- Fixed display of shortcuts after installing deployed applications.
+- Fixed launching applications with spaces in the name. Thanks @ahndee (#384)
+- Fixed deployment of the Renderer plugin.
+- Minor bug fixes and improvements.
+
+### New Features
+- Added a new deployment plugin management system.
+
+### New options
+
+- extraPlugin - sets an additional path to third-party application plug-in
+- enablePlugins - enables additional plugins for distribution.
+- disablePlugins - disables plugins for distribution.
+
 ## CQtDeployer 1.4.4
 
 ### New options
