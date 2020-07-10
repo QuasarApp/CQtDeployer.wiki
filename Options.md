@@ -90,6 +90,16 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |  -icon [package;val,val]     | Sets path to icon for package                                    |
 |  -publisher [package;val,val]| Sets publisher for package                                       |
 
+## Plugins Controll Options
+
+| Option                      | Descriptiion                                              |
+|-----------------------------|-----------------------------------------------------------|
+|  -extraPlugin [package;val1;val2,SingeleVal]| Sets an additional path to third-party application plug-in |
+|  -enablePlugins [package;val1;val2,SingeleVal] | Enables additional plugins for distribution.  |
+|  -disablePlugins [package;val1;val2,SingeleVal]| Disables plugins for distribution.            |
+|                    |You can disable any plugin of your Qt build, just see the yourQtFolder/plugins forlder for available plugins.|
+| |Example: if you want disable qxcb plugin: -disablePlugins qxcb. Note that the name of the plugin is indicated without its extension.|
+
 ## QtInstallFramework options:
 | Option                      | Descriptiion                                              |
 |-----------------------------|-----------------------------------------------------------|
