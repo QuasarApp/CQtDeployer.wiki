@@ -41,8 +41,8 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |                             | (not recommended, as it takes great amount of computer memory)  |
 |   qif                       | Create the QIF installer for deployement programm"              |
 |                             | Example: cqtdeployer qif" },                              |
-|   deploySystem              | Deploys all libraries  (do not work in snap )                   |                   
-|   deploySystem-with-libc    | deploy all libs libs (only linux) (do not work in snap )        |
+|   deploySystem              | Deploys all libraries                                           |
+|   deploySystem-with-libc    | deploy all libs libs (only linux)                               |
 
 ### Deploy options:
 | Option                      | Descriptiion                                              |
