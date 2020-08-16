@@ -1,5 +1,15 @@
 # Chnage log for all versions of the CQtDeployer.
 
+## CQtDeployer 1.5.0 Alpha
+### Corrections
+- bug fixes and improvements.
+
+### New Features
+- Added a new Theme for qif installer "quasarDark".
+
+### New options
+- zip - create the ZIP arhive for deployement programm
+
 
 ## CQtDeployer 1.4.5
 ### Corrections
