@@ -1,3 +1,2 @@
-
-If you want to help the project, then you can donate a small amount to our bitcoin wallet.
-##### Bitcoin address -  1NJNbDKmezcUcHRfzpBeq2fHeG21oEKX8Q
+## Support the project
+If you like what we do and it benefits you, you can support the project on the official page [QuasarApp in Patreon](https://www.patreon.com/QuasarApp)
