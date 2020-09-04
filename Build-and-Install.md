@@ -6,7 +6,7 @@
 - git submodule update --init --recursive
 - qmake -r
      - Here you must definitely call the qmake that was loaded from the 1st item.
-     - Example: ~/Qt/5.14.0/gcc_64/bin/qmake -r
+     - Example: ~/Qt/5.15.0/gcc_64/bin/qmake -r
 - make -j$(nproc)
 - make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
@@ -17,11 +17,11 @@
 - git clone https://github.com/QuasarApp/CQtDeployer.git
 - cd CQtDeployer
 - git submodule update --init --recursive
-- SET PATH=C:/Qt/Tools/mingw730_64/bin;%PATH%
+- SET PATH=C:/Qt/Tools/mingw810_64/bin;%PATH%
      - It is important to set up the qt environment.
 - qmake.exe -r
      - Here you must definitely call the qmake that was loaded from the 1st item.
-     - Example: C:/Qt/5.14.0/mingw73_64/bin/qmake.exe -r
+     - Example: C:/Qt/5.15.0/mingw81_64/bin/qmake.exe -r
 - migw32-make -j8
 - migw32-make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
