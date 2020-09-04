@@ -1,4 +1,5 @@
-# Building from source
+# Сборка из исходников
+
 ## Build for Linux
 - install qt and qt QtInstallFrameWork from [qt installer](https://www.qt.io/download-qt-installer?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f9bb77-7bb77-4bb77-4)
 - git clone https://github.com/QuasarApp/CQtDeployer.git
@@ -28,7 +29,7 @@
 - ./Distro/CQtDeployerInstaller.exe
 ---
 
-# Instalation without building 
+# Installation without building
 You can download the latest version of the application [here](https://github.com/QuasarApp/CQtDeployer/releases).
 
 ### Snap 
