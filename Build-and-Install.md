@@ -28,7 +28,7 @@
 - ./Distro/CQtDeployerInstaller.exe
 ---
 
-# The Instalation without building 
+# Instalation without building 
 You can download the latest version of the application [here](https://github.com/QuasarApp/CQtDeployer/releases).
 
 ### Snap 
