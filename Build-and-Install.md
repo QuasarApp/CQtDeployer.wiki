@@ -9,7 +9,6 @@
 - make -j$(nproc)
 - make deploy
      - #this command requires installed [cqtdeployer](https://github.com/QuasarApp/CQtDeployer/releases)
-     - ##### If you are building cqtdeployer using qt from your OS repository, use only the cqtdeployer installed from the github installer. The fact is that the snap package does not have access to system libraryes.
 - ./Distro/CQtDeployerInstaller.run
 
 ## Build for Windows (CMD)
