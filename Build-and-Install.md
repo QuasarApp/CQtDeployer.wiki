@@ -38,3 +38,10 @@ You can download the latest version of the application [here](https://github.com
 If you are using the snap version of the application. Enable all permissions for cqtdeployer.
 this can be done in the snap-store
 Or starting with ubuntu 20.04 in the ubuntu application settings manager.
+
+If you do not have the GUI then you can enable all permissions using next commands:
+``` bash
+sudo snap connect cqtdeployer:process-control
+sudo snap connect cqtdeployer:removable-media
+sudo snap connect cqtdeployer:system-backup
+```
