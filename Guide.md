@@ -20,19 +20,19 @@ The CQtDeployer is application for extract all depends library of executable and
 
 For example, I wrote a simple qt application using qml - MyApp.
 ### MyApp (main.cpp)
-```C ++
+```cpp
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
 
 int main (int argc, char * argv [])
 {
-    QCoreApplication :: setAttribute (Qt :: AA_EnableHighDpiScaling);
+    QCoreApplication::setAttribute(Qt::AA_EnableHighDpiScaling);
 
     QGuiApplication app (argc, argv);
 
     QQmlApplicationEngine engine;
-    engine.load (QUrl (QStringLiteral ("qrc: /main.qml")));
-    if (engine.rootObjects (). isEmpty ())
+    engine.load (QUrl (QStringLiteral("qrc: /main.qml")));
+    if (engine.rootObjects ().isEmpty )
         return -1;
 
     return app.exec ();
@@ -88,7 +88,7 @@ cqtdeployer -bin myApp -qmake /media/D/Qt/5.12.3/gcc_64/bin/qmake -qmlDir ./
 After executing this command, you will receive a fully ready application for work with a ready launcher, which will set up all the necessary environments for your application to work on all machines running Linux.
 
 ### Total
-After running the QtDeployer Console, the contents of the folder with your application should look like this:
+After running the QtDeployer, the contents of the folder with your application should look like this:
 ``` bash
 
 drwxr-xr-x 7 andrei andrei 4096 May 24 12:22 ./
@@ -104,10 +104,10 @@ drwxr-xr-x 2 andrei andrei 4096 May 24 12:22 translations/
 ```
 ![cqtdeployer result](https://user-images.githubusercontent.com/12465465/58318590-bdcea300-7e20-11e9-8b45-37a13aeef222.png)
 * myApp.sh - your application launch script
-* bin - folder with your binary
-* lib - a folder with all the necessary dependencies of your application.
-* plugins - qt plugins needed for the application to work
-* qml - qml dependencies.
-* translations - standard qt translations.
+* bin - the folder with your binary
+* lib - the folder with all necessary dependencies of your application.
+* plugins - the qt plugins needed for an application to work
+* qml -  the folder with qml dependencies.
+* translations - the folder with standard qt translations.
 
-Thus, you can prepare your application for packaging in a deb or snap package, after which you can begin to distribute it. Note that after running cqtdeployer, your application must be launched using the sh script, which will set up the necessary environment for your application.
+So, you can prepare your application for packaging in a deb or snap package, after which you can begin to distribute it. Note that after running cqtdeployer, your application must be launched using the sh script, which will set up the necessary environment for your application.
