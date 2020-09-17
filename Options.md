@@ -43,8 +43,8 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |                             | Example: cqtdeployer qif" },                              |
 |                             | Starting with CQtDeployer 1.5 you can specify the path to your own installer template. |
 |                             | Examples: cqtdeployer -qif path/to/myCustom/qif. More details can be found [here](https://github.com/QuasarApp/CQtDeployer/wiki/QIF(en)) |
-|   deploySystem              | Deploys all libraries                                           |
-|   deploySystem-with-libc    | deploy all libs libs (only linux)                               |
+|   deploySystem              | Deploys all libraries not recomendet because there may be conflicts with system libraries                                           |
+|   deploySystem-with-libc    | Deploy all libs include libc (only linux). Do not use this option for a gui application, for gu use the deploySystem option                             |
 
 ### Deploy options:
 | Option                      | Descriptiion                                              |
