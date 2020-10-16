@@ -19,6 +19,7 @@
 - Fixed snap version of cqtdeployer, added support for qmake search by RPATH #424 #420
 - Fixed help message.
 - Minor bug fixes and improvements.
+- Removed deprecated option extractPlugins. #371
 
 ### New options
 - noQt - Ignore the error of initialize of a qmake. Use only if your application does not use the qt framework.
