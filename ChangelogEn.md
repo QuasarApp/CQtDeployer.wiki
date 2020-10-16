@@ -11,6 +11,18 @@
 - zip - create the ZIP arhive for deployement programm
 
 
+## CQtDeployer 1.4.6
+### Corrections
+- Fixed deploy sql drivers #367
+- Fixed algorithm of deploy libraryes. #423 #371
+- Fixed working with a qt from the linux system repository. (classic instaler only) #422
+- Fixed snap version of cqtdeployer, added support for qmake search by RPATH #424 #420
+- Fixed help message.
+- Minor bug fixes and improvements.
+
+### New options
+- noQt - Ignore the error of initialize of a qmake. Use only if your application does not use the qt framework.
+
 ## CQtDeployer 1.4.5
 ### Corrections
 - Optimized project deployment performance. 60% faster.
