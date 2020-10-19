@@ -5,10 +5,10 @@
 |---|---|---|----|
 | Automatic updates  | NO  |  YES | NO | 
 | Online updates  | YES  | YES  | YES |
-| Support of system libraries  |  YES |  YES | YES |
-| Support of the create installers  |  YES | YES  | YES |
-| Support of the create archives  |  YES |  YES | YES |
-| Support of the search of libraries and cmake from environment  |  YES |  NO | YES |
-| Support of the search of the qmake from a RPATH |  YES |  YES | NO | 
+| Deploy system libraries  |  YES |  YES | YES |
+| Create installers  |  YES | YES  | YES |
+| Create archives  |  YES |  YES | YES |
+| Search of libraries and cmake from environment  |  YES |  NO | YES |
+| Search of the qmake from a RPATH |  YES |  YES | NO | 
 | Support of the 'strip' command  |  YES |  NO | NO |
 | Support work with the qmake from a system repository of OS| YES| NO| NO |
