@@ -15,3 +15,4 @@
 * [Packing](https://github.com/QuasarApp/CQtDeployer/wiki/Packing(en))
 * [Change log page](https://github.com/QuasarApp/CQtDeployer/wiki/ChangelogEn)
 * [Reviews](https://github.com/QuasarApp/CQtDeployer/wiki/ReleaseReviews.en)
+* [Compare Features](https://github.com/QuasarApp/CQtDeployer/wiki/CompareFeatures)
