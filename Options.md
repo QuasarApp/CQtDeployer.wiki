@@ -38,10 +38,14 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |   v / version               | Shows compiled version                                          |
 |   allQmlDependes            | Extracts all the qml libraries.                                 |
 |                             | (not recommended, as it takes great amount of computer memory)  |
-|   qif                       | Create the QIF installer for deployement programm"              |
+|   qif                       | Create the QIF installer for deployment programm"              |
 |                             | Example: cqtdeployer qif" },                              |
 |                             | Starting with CQtDeployer 1.5 you can specify the path to your own installer template. |
 |                             | Examples: cqtdeployer -qif path/to/myCustom/qif. More details can be found [here](https://github.com/QuasarApp/CQtDeployer/wiki/QIF(en)) |
+|   deb                       | Create the deb package for deployment programm"              |
+|                             | Example: cqtdeployer deb" },                              |
+|                             | you can specify the path to your own DEBIAN template. |
+|                             | Examples: cqtdeployer -deb path/to/myCustom/DEBIAN. More details can be found [here](https://github.com/QuasarApp/CQtDeployer/wiki/DEB(en)) |
 |   deploySystem              | Deploys all libraries not recomendet because there may be conflicts with system libraries                                           |
 |   deploySystem-with-libc    | Deploy all libs include libc (only linux). Do not use this option for a gui application, for gu use the deploySystem option                             |
 
@@ -90,6 +94,7 @@ cqtdeployer -option1 value1 -option2 list, of, values ​​flag1 flag2 flag3
 |  -releaseDate [package;val,val] | Sets release date for package                                 |
 |  -icon [package;val,val]     | Sets path to icon for package                                    |
 |  -publisher [package;val,val]| Sets publisher for package                                       |
+|  -homepage [package;val,val] | Sets the homepage url for a package                              |
 
 ## Plugins Controll Options
 
