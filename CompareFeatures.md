@@ -1,5 +1,6 @@
 # Compare Features of Distributions of the CQtDeployer
 
+### snap vs installer vs windows installer
 
 | Feature name  | Classic linux version (Installer)  |  Snap Version | Windows version |
 |---|---|---|----|
