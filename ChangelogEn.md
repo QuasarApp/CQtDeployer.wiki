@@ -11,6 +11,15 @@
 - zip - create the ZIP arhive for deployement programm
 
 
+## CQtDeployer 1.4.7
+### Corrections
+- Fixed deploy the qxcb plugin. #438
+- Fixed deploy the qtGui module. #446
+
+### New Features
+- Added support of Qt6 #437
+- Added support of Qt installer Framework 4 (with improved command line interface experience) #436
+
 ## CQtDeployer 1.4.6
 ### Corrections
 - Fixed deploy sql drivers #367
